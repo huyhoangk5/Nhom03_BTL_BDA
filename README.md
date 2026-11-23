@@ -30,26 +30,7 @@ Nhom03_BTL_BDA
 
 ---
 
-## Cấu trúc và Nội dung chi tiết của Chương trình (`ChuongTrinh.ipynb`)
-
-Chương trình được tổ chức tuần tự, chặt chẽ gồm 3 phần chính từ khám phá dữ liệu, xây dựng mô hình phân loại đa lớp đến thực nghiệm đo lường hiệu năng tính toán phân tán:
-
-```
-ChuongTrinh.ipynb
-├── 1. Khám phá, phân tích, trực quan hóa dữ liệu (EDA & Tiền xử lý)
-├── 2. Xây dựng mô hình
-│   ├── 2.1. Huấn luyện và tối ưu mô hình phân loại đa lớp
-│   ├── 2.2. Đánh giá mô hình trên tập kiểm thử
-│   └── 2.3. Giải thích mô hình XGBoost đa lớp (SHAP & Feature Importance)
-└── 3. So sánh các thuật toán phân loại và đo lường hiệu năng đơn luồng so với phân tán
-    ├── 3.1. Chuẩn bị môi trường đo
-    ├── 3.2. So sánh 5 thuật toán phân loại
-    ├── 3.3. Sinh dữ liệu benchmark có kiểm soát
-    ├── 3.4. Thực nghiệm đơn luồng và phân tán
-    └── 3.5. Bảng và biểu đồ tổng hợp kết quả
-```
-
----
+## Nội dung chi tiết của Chương trình
 
 ### 1. Khám phá, phân tích, trực quan hóa dữ liệu (EDA & Tiền xử lý)
 Mục tiêu: Đọc, làm sạch, phân tích thống kê đa chiều và chuẩn bị pipeline tiền xử lý chống rò rỉ dữ liệu (*data leakage*).
@@ -190,6 +171,19 @@ pip install pandas numpy matplotlib seaborn scipy kagglehub scikit-learn xgboost
 2. Chọn Kernel Python tương ứng.
 3. Bấm **Run All** để chạy toàn bộ chương trình từ Phần 1 đến Phần 3.
 *(Lưu ý: Dataset từ Kaggle sẽ được tải và lưu trong thư mục cache tự động, không yêu cầu can thiệp thủ công).*
+
+### 4. Khởi chạy Ứng dụng Web Demo Streamlit
+Bạn có thể khởi chạy giao diện Web Demo theo một trong hai cách sau:
+
+- **Cách 1 (Khuyên dùng - Nhanh nhất):**
+  Nhấp đúp chuột trực tiếp vào tệp **`run_app.bat`** tại thư mục gốc của dự án. Hệ thống sẽ tự động bật server Streamlit và mở trình duyệt web.
+
+- **Cách 2 (Qua dòng lệnh Terminal):**
+  ```bash
+  python -m streamlit run app/app.py
+  ```
+  Trình duyệt web sẽ tự động mở giao diện ứng dụng tại địa chỉ: `http://localhost:8501`.
+
 
 ### 4. Khởi chạy Ứng dụng Web Demo Streamlit
 Bạn có thể khởi chạy giao diện Web Demo theo một trong hai cách sau:
