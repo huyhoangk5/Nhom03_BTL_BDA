@@ -1,4 +1,51 @@
 Genetic Markers,Autoantibodies,Family History,Environmental Factors,Insulin Levels,Age,BMI,Physical Activity,Dietary Habits,Blood Pressure,Cholesterol Levels,Waist Circumference,Blood Glucose Levels,Ethnicity,Socioeconomic Factors,Smoking Status,Alcohol Consumption,Glucose Tolerance Test,History of PCOS,Previous Gestational Diabetes,Pregnancy History,Weight Gain During Pregnancy,Pancreatic Health,Pulmonary Function,Cystic Fibrosis Diagnosis,Steroid Use History,Genetic Testing,Neurological Assessments,Liver Function Tests,Digestive Enzyme Levels,Urine Test,Birth Weight,Early Onset Symptoms
-Positive,Negative,No,Present,40,44,38,High,Healthy,124,201,50,168,Low Risk,Medium,Smoker,High,Normal,No,No,Normal,18,36,76,No,No,Positive,3,Normal,56,Ketones Present,2629,No
-Positive,Negative,No,Present,13,1,17,High,Healthy,73,121,24,178,Low Risk,High,Non-Smoker,Moderate,Normal,Yes,No,Normal,8,26,60,Yes,No,Negative,1,Normal,28,Glucose Present,1881,Yes
-Positive,Positive,Yes,Present,27,36,24,High,Unhealthy,121,185,36,105,Low Risk,Medium,Smoker,High,Abnormal,Yes,No,Normal,15,56,80,Yes,No,Negative,1,Abnormal,55,Ketones Present,3622,Yes
+Negative,Positive,No,Present,34,54,32,Moderate,Unhealthy,119,222,37,188,Low Risk,Medium,Smoker,Low,Normal,Yes,Yes,Complications,36,46,67,No,No,Negative,2,Abnormal,63,Ketones Present,2533,No
+Positive,Positive,No,Absent,43,74,32,Low,Healthy,123,268,35,190,Low Risk,High,Smoker,Moderate,Abnormal,Yes,No,Complications,25,44,70,Yes,Yes,Negative,2,Abnormal,57,Normal,2634,Yes
+Negative,Positive,No,Present,20,57,27,Low,Unhealthy,116,293,41,237,High Risk,Low,Smoker,Low,Abnormal,Yes,Yes,Normal,27,28,65,No,No,Positive,3,Abnormal,42,Ketones Present,3947,Yes
+Negative,Positive,Yes,Absent,17,30,39,High,Unhealthy,122,251,41,137,High Risk,High,Non-Smoker,Low,Normal,Yes,Yes,Normal,36,48,61,No,Yes,Positive,3,Normal,91,Protein Present,3237,Yes
+Positive,Positive,No,Absent,15,28,21,High,Healthy,103,237,33,90,Low Risk,Medium,Smoker,High,Normal,No,Yes,Normal,17,63,88,Yes,No,Negative,1,Abnormal,55,Glucose Present,2634,No
+Negative,Negative,No,Absent,29,52,22,Moderate,Unhealthy,146,219,40,244,High Risk,High,Smoker,High,Abnormal,Yes,Yes,Normal,22,50,74,Yes,No,Positive,2,Normal,69,Normal,3975,Yes
+Positive,Positive,No,Present,25,28,28,High,Healthy,110,187,32,105,Low Risk,Medium,Non-Smoker,Low,Abnormal,No,Yes,Complications,29,60,85,No,Yes,Negative,2,Normal,64,Normal,3301,Yes
+Negative,Negative,No,Present,27,61,37,High,Healthy,116,202,37,191,High Risk,High,Smoker,Moderate,Normal,No,No,Complications,18,96,61,No,Yes,Positive,2,Normal,54,Normal,2755,No
+Negative,Negative,No,Present,13,34,27,Moderate,Healthy,112,213,32,123,Low Risk,Low,Non-Smoker,High,Abnormal,No,No,Complications,21,42,77,No,No,Positive,1,Normal,77,Normal,2929,Yes
+Positive,Positive,Yes,Absent,36,42,31,Low,Unhealthy,127,156,34,107,High Risk,Low,Non-Smoker,Moderate,Normal,No,No,Complications,14,63,83,No,No,Positive,2,Normal,33,Glucose Present,2785,No
+Negative,Positive,No,Absent,18,20,22,Moderate,Healthy,109,211,34,117,High Risk,Low,Non-Smoker,Low,Abnormal,No,No,Normal,23,50,54,Yes,Yes,Negative,2,Normal,68,Ketones Present,3547,Yes
+Positive,Positive,Yes,Absent,18,11,21,Moderate,Unhealthy,82,160,27,219,High Risk,Medium,Smoker,High,Normal,No,No,Normal,3,25,46,No,Yes,Negative,1,Normal,20,Glucose Present,2672,No
+Positive,Positive,No,Absent,27,52,20,High,Unhealthy,123,170,35,106,High Risk,Medium,Smoker,Low,Abnormal,Yes,Yes,Normal,14,51,81,Yes,No,Positive,1,Normal,63,Normal,3444,Yes
+Negative,Positive,No,Absent,28,51,27,Moderate,Unhealthy,139,226,40,248,High Risk,Medium,Non-Smoker,Moderate,Normal,Yes,Yes,Normal,16,25,76,Yes,Yes,Negative,3,Abnormal,49,Glucose Present,4389,No
+Negative,Positive,Yes,Absent,19,38,34,High,Healthy,120,235,36,130,Low Risk,High,Non-Smoker,Low,Normal,No,No,Normal,16,67,78,No,No,Negative,2,Abnormal,43,Ketones Present,2969,No
+Positive,Negative,No,Absent,37,55,33,Low,Unhealthy,115,205,37,100,High Risk,High,Smoker,Low,Normal,No,Yes,Normal,8,54,72,Yes,Yes,Positive,1,Normal,42,Normal,3987,No
+Negative,Negative,No,Present,33,52,28,High,Healthy,125,218,41,242,High Risk,Low,Smoker,Moderate,Normal,No,Yes,Complications,22,69,65,Yes,Yes,Negative,3,Abnormal,64,Glucose Present,4222,Yes
+Negative,Negative,Yes,Present,24,49,26,High,Unhealthy,118,226,37,100,Low Risk,High,Smoker,High,Normal,Yes,No,Normal,27,44,82,Yes,Yes,Negative,1,Abnormal,45,Ketones Present,3651,No
+Negative,Positive,No,Present,14,10,24,Moderate,Healthy,105,134,31,173,High Risk,High,Smoker,Moderate,Abnormal,Yes,No,Complications,3,29,45,Yes,Yes,Negative,1,Normal,10,Normal,2059,No
+Positive,Positive,No,Present,44,39,38,High,Healthy,124,228,41,154,Low Risk,High,Smoker,High,Abnormal,No,No,Normal,23,31,70,Yes,No,Positive,3,Normal,85,Glucose Present,3636,Yes
+Positive,Positive,No,Present,10,1,15,Low,Healthy,66,134,26,161,High Risk,Medium,Non-Smoker,Moderate,Abnormal,No,Yes,Complications,5,24,58,No,No,Negative,2,Normal,19,Normal,1735,No
+Negative,Negative,Yes,Absent,39,53,23,Moderate,Healthy,120,295,45,230,High Risk,Medium,Smoker,High,Abnormal,No,Yes,Complications,26,27,78,Yes,Yes,Positive,2,Abnormal,59,Normal,2662,No
+Positive,Negative,No,Absent,31,52,27,Moderate,Unhealthy,146,219,49,203,High Risk,High,Non-Smoker,Low,Abnormal,No,No,Complications,21,72,73,Yes,Yes,Positive,2,Abnormal,31,Protein Present,3278,Yes
+Negative,Negative,No,Absent,45,63,31,Moderate,Unhealthy,127,262,39,153,Low Risk,High,Smoker,Low,Normal,Yes,No,Complications,25,37,75,No,Yes,Positive,3,Abnormal,56,Ketones Present,3305,No
+Negative,Negative,No,Present,11,14,17,Moderate,Healthy,80,103,32,195,Low Risk,High,Smoker,High,Abnormal,No,No,Normal,2,29,63,No,Yes,Negative,1,Abnormal,12,Glucose Present,2212,Yes
+Positive,Positive,Yes,Absent,21,34,34,High,Healthy,112,161,35,117,Low Risk,Low,Smoker,High,Normal,No,No,Normal,21,40,86,Yes,No,Negative,2,Normal,52,Ketones Present,3802,No
+Positive,Negative,No,Present,6,2,24,Low,Unhealthy,100,117,30,186,Low Risk,Low,Non-Smoker,Low,Abnormal,No,Yes,Normal,1,19,60,No,No,Positive,1,Abnormal,29,Ketones Present,2181,No
+Negative,Negative,Yes,Absent,41,41,33,Moderate,Healthy,138,208,35,160,Low Risk,Low,Smoker,Low,Normal,No,Yes,Complications,15,52,74,Yes,Yes,Negative,3,Normal,42,Glucose Present,2837,No
+Negative,Negative,No,Present,23,28,27,Moderate,Unhealthy,115,209,31,90,High Risk,High,Smoker,Moderate,Abnormal,Yes,Yes,Normal,26,41,77,Yes,No,Positive,1,Abnormal,71,Glucose Present,3055,No
+Positive,Negative,Yes,Absent,37,41,34,Low,Unhealthy,105,224,37,129,Low Risk,High,Non-Smoker,Low,Abnormal,Yes,No,Complications,15,61,88,Yes,Yes,Negative,2,Normal,60,Protein Present,3924,No
+Positive,Positive,No,Present,38,49,31,Low,Unhealthy,128,174,43,109,High Risk,High,Non-Smoker,Moderate,Abnormal,No,Yes,Normal,11,66,76,No,Yes,Negative,1,Normal,62,Protein Present,3667,No
+Negative,Positive,No,Present,14,9,16,Moderate,Healthy,89,142,32,288,High Risk,High,Smoker,Moderate,Abnormal,Yes,Yes,Complications,4,12,49,No,Yes,Negative,1,Abnormal,12,Normal,2177,No
+Negative,Positive,Yes,Present,46,51,34,High,Healthy,118,294,49,231,High Risk,Medium,Smoker,Low,Abnormal,No,No,Normal,20,31,63,Yes,No,Positive,3,Abnormal,42,Normal,3608,Yes
+Negative,Positive,Yes,Present,16,47,28,Moderate,Unhealthy,131,261,46,202,Low Risk,High,Non-Smoker,High,Abnormal,Yes,Yes,Normal,20,43,74,No,No,Negative,3,Normal,65,Protein Present,3659,Yes
+Positive,Positive,No,Absent,11,15,16,High,Unhealthy,90,159,30,258,Low Risk,Low,Non-Smoker,Moderate,Normal,No,Yes,Complications,4,24,32,No,Yes,Positive,1,Normal,16,Normal,1500,Yes
+Positive,Positive,Yes,Absent,25,57,36,Moderate,Unhealthy,116,225,38,242,Low Risk,High,Non-Smoker,High,Normal,Yes,No,Normal,20,38,75,Yes,No,Positive,2,Normal,39,Ketones Present,4443,No
+Negative,Negative,Yes,Absent,17,62,30,Low,Unhealthy,119,228,40,195,High Risk,High,Smoker,High,Normal,Yes,Yes,Complications,18,89,60,No,No,Negative,2,Normal,76,Ketones Present,2798,Yes
+Positive,Negative,No,Present,12,10,20,High,Healthy,89,134,33,206,Low Risk,Low,Smoker,High,Normal,No,No,Complications,2,25,62,No,No,Negative,2,Abnormal,22,Protein Present,1867,No
+Positive,Positive,Yes,Present,17,17,26,Moderate,Healthy,95,157,30,113,High Risk,High,Non-Smoker,High,Abnormal,Yes,No,Normal,13,56,55,No,No,Positive,1,Abnormal,67,Normal,2787,Yes
+Positive,Negative,Yes,Absent,15,6,16,High,Healthy,101,130,26,295,Low Risk,Low,Non-Smoker,Moderate,Abnormal,Yes,No,Complications,0,15,66,No,Yes,Positive,1,Normal,20,Protein Present,1890,No
+Negative,Positive,No,Present,13,22,20,Moderate,Unhealthy,100,190,34,80,High Risk,Low,Non-Smoker,Low,Normal,Yes,Yes,Normal,6,39,72,No,No,Positive,1,Normal,52,Ketones Present,2995,No
+Negative,Negative,No,Present,32,31,23,Moderate,Healthy,142,243,35,137,Low Risk,Medium,Smoker,Moderate,Normal,Yes,Yes,Complications,22,43,79,No,Yes,Negative,2,Normal,57,Normal,2892,Yes
+Negative,Positive,No,Absent,5,0,16,Low,Healthy,73,161,26,136,Low Risk,Medium,Non-Smoker,Moderate,Normal,Yes,No,Complications,8,39,50,Yes,Yes,Positive,2,Abnormal,27,Protein Present,1790,Yes
+Negative,Negative,No,Absent,5,28,19,Low,Unhealthy,104,173,28,136,High Risk,Low,Non-Smoker,High,Normal,No,Yes,Normal,18,50,76,No,No,Negative,1,Abnormal,38,Normal,3483,No
+Negative,Negative,No,Absent,10,19,28,Moderate,Unhealthy,92,191,34,132,High Risk,Medium,Smoker,Low,Abnormal,No,Yes,Normal,9,73,86,Yes,Yes,Positive,2,Normal,33,Normal,3452,Yes
+Negative,Negative,Yes,Absent,5,10,21,Low,Unhealthy,87,132,26,172,Low Risk,High,Non-Smoker,High,Normal,No,Yes,Normal,4,16,51,Yes,Yes,Positive,2,Normal,27,Protein Present,2021,No
+Positive,Negative,No,Present,10,56,21,Low,Healthy,117,229,33,107,High Risk,High,Non-Smoker,Low,Abnormal,Yes,Yes,Normal,17,71,80,No,Yes,Positive,1,Abnormal,37,Protein Present,2582,No
+Positive,Negative,Yes,Absent,46,65,36,High,Healthy,139,228,45,163,Low Risk,High,Non-Smoker,Moderate,Abnormal,Yes,Yes,Normal,39,30,62,Yes,Yes,Negative,2,Normal,85,Protein Present,3434,Yes
+Negative,Negative,Yes,Present,19,27,29,High,Unhealthy,103,182,32,171,Low Risk,Medium,Non-Smoker,High,Abnormal,No,No,Normal,21,45,82,Yes,No,Negative,2,Normal,52,Normal,2921,Yes
+Positive,Positive,No,Present,34,38,32,Low,Healthy,116,164,39,130,High Risk,Low,Smoker,Moderate,Abnormal,Yes,Yes,Complications,8,43,74,Yes,No,Negative,2,Abnormal,64,Normal,3543,No
