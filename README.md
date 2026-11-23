@@ -8,7 +8,25 @@ Báo cáo Bài tập lớn môn **Phân tích Dữ liệu lớn (Big Data Analyt
 - **Đề tài:** PHÂN TÍCH VÀ XÂY DỰNG MÔ HÌNH DỰ ĐOÁN MẮC BỆNH TIỂU ĐƯỜNG SỬ DỤNG BỘ DỮ LIỆU DIABETES
 - **Tập dữ liệu gốc (Kaggle):** [Diabetes Dataset - Ankit Batra](https://www.kaggle.com/datasets/ankitbatra1210/diabetes-dataset) (Quy mô: 70.000 dòng, 34 thuộc tính, 13 thể bệnh tiểu đường khác nhau).
 - **Tài liệu Báo cáo chi tiết (Google Docs):** [Báo cáo BTL Nhóm 03](https://docs.google.com/document/d/1ag3rUzlGgeqpg1S8HndxZD-8Jwzw5NgTqOVC_bxllAE/edit?usp=sharing)
-- **Tệp mã nguồn chính:** `ChuongTrinh.ipynb` (được tối ưu để chạy trên môi trường Jupyter Notebook cục bộ và hỗ trợ tính toán phân tán với Dask).
+- **Tệp mã nguồn phân tích:** `ChuongTrinh.ipynb` (được tối ưu để chạy trên môi trường Jupyter Notebook cục bộ và hỗ trợ tính toán phân tán với Dask).
+- **Ứng dụng Web Demo:** Thư mục `app/` và tệp khởi chạy nhanh `run_app.bat`.
+
+---
+
+## Cấu trúc Kho Mã nguồn
+
+```
+Nhom03_BTL_BDA
+├── ChuongTrinh.ipynb          # Notebook phân tích, huấn luyện và benchmark (Phần 1 -> Phần 3)
+├── run_app.bat                # Tệp thực thi 1-click khởi chạy nhanh ứng dụng Web Demo
+├── app/                       # Ứng dụng Web Demo chẩn đoán lâm sàng tương tác
+│   ├── app.py                 # Mã nguồn giao diện Streamlit
+│   ├── export_model.py        # Script huấn luyện và đóng gói pipeline mô hình
+│   ├── model_bundle.pkl       # Pipeline XGBoost, tiền xử lý, imputer và SHAP explainer
+│   ├── sample_cases.json      # 13 hồ sơ bệnh nhân mẫu chuẩn cho 13 thể bệnh
+│   └── template.csv           # Tệp mẫu tải về cho chức năng dự đoán hàng loạt
+└── README.md
+```
 
 ---
 
@@ -137,6 +155,24 @@ Mục tiêu: Đánh giá độc lập 5 thuật toán học máy phổ biến v�
 
 ---
 
+### 4. Triển khai Giao diện Demo tương tác (Web Demo Streamlit)
+Mục tiêu: Đóng gói toàn bộ Pipeline tiền xử lý và mô hình XGBoost tốt nhất vào một ứng dụng web lâm sàng hoàn chỉnh (`app/app.py`), hỗ trợ chẩn đoán ca bệnh đơn lẻ và dự đoán hàng loạt từ file.
+
+- **Cơ chế Tự động bù khuyết dữ liệu (Cơ chế 1):** Tự động điền các trường thiếu bằng giá trị trung vị (`Median`) cho biến số và giá trị phổ biến (`Mode / Normal`) cho biến phân loại, ngăn chặn hoàn toàn lỗi thiếu trường hay `NaN`.
+- **Cơ chế Cảnh báo độ tin cậy lâm sàng (Cơ chế 3):** Phân tích sự hiện diện của 10 dấu ấn sinh học cận lâm sàng then chốt (Đường huyết, GTT, Insulin, Kháng thể, Men tụy, Chức năng phổi, Cân nặng sơ sinh, Xét nghiệm gen...) để đưa ra cảnh báo độ tin cậy tương ứng (`HIGH`, `MEDIUM`, `LOW`).
+- **Biểu mẫu 6 nhóm chỉ số lâm sàng:** Tối ưu hóa 33 trường dữ liệu thành 100% các nút bấm chọn (Radio, Dropdown, Slider, Hộp số), không dùng ô nhập văn bản tự do:
+  1. *Nhóm Di truyền và Miễn dịch (4 chỉ số)*
+  2. *Nhóm Xét nghiệm Sinh hóa (6 chỉ số)*
+  3. *Nhóm Thể chất và Nội tiết (8 chỉ số)*
+  4. *Nhóm Tiền sử Sản khoa (4 chỉ số)*
+  5. *Nhóm Lối sống và Môi trường (7 chỉ số)*
+  6. *Nhóm Tiền sử Bệnh lý (4 chỉ số)*
+- **Dữ liệu thử nghiệm (13 ca bệnh mẫu):** Cung cấp 13 ca bệnh thực tế đại diện cho 13 thể bệnh với tính năng tự động điền (Auto-fill) 1-click vào form.
+- **Trực quan hóa kết quả & SHAP:** Hiển thị thẻ kết luận nguy cơ cao nhất, biểu đồ thanh xác suất 13 thể bệnh và biểu đồ đóng góp đặc trưng SHAP (Local Feature Importance).
+- **Dự đoán hàng loạt theo lô (Batch Prediction):** Hỗ trợ tải lên file CSV/Excel danh sách nhiều bệnh nhân, tự động bù khuyết, thống kê dịch tễ và xuất kết quả ra file `.csv`.
+
+---
+
 ## Hướng dẫn cài đặt và Chạy chương trình
 
 ### 1. Yêu cầu hệ thống
@@ -146,11 +182,23 @@ Mục tiêu: Đánh giá độc lập 5 thuật toán học máy phổ biến v�
 ### 2. Cài đặt các thư viện phụ thuộc
 Mở terminal và cài đặt các thư viện cần thiết:
 ```bash
-pip install pandas numpy matplotlib seaborn scipy kagglehub scikit-learn xgboost joblib shap psutil pyarrow "dask[distributed,dataframe]"
+pip install pandas numpy matplotlib seaborn scipy kagglehub scikit-learn xgboost joblib shap psutil pyarrow "dask[distributed,dataframe]" streamlit
 ```
 
-### 3. Chạy chương trình
+### 3. Chạy chương trình phân tích và huấn luyện
 1. Mở tệp `ChuongTrinh.ipynb`.
 2. Chọn Kernel Python tương ứng.
 3. Bấm **Run All** để chạy toàn bộ chương trình từ Phần 1 đến Phần 3.
 *(Lưu ý: Dataset từ Kaggle sẽ được tải và lưu trong thư mục cache tự động, không yêu cầu can thiệp thủ công).*
+
+### 4. Khởi chạy Ứng dụng Web Demo Streamlit
+Bạn có thể khởi chạy giao diện Web Demo theo một trong hai cách sau:
+
+- **Cách 1 (Khuyên dùng - Nhanh nhất):**
+  Nhấp đúp chuột trực tiếp vào tệp **`run_app.bat`** tại thư mục gốc của dự án. Hệ thống sẽ tự động bật server Streamlit và mở trình duyệt web.
+
+- **Cách 2 (Qua dòng lệnh Terminal):**
+  ```bash
+  python -m streamlit run app/app.py
+  ```
+  Trình duyệt web sẽ tự động mở giao diện ứng dụng tại địa chỉ: `http://localhost:8501`.
