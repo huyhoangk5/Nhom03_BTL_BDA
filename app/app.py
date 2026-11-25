@@ -349,7 +349,7 @@ def main() -> None:
         selected_sample = col_preset.selectbox("Danh sách 13 thể bệnh mẫu:", sample_options, index=0)
         
         # Nút nạp dữ liệu mẫu
-        if col_btn_load.button("Nạp dữ liệu mẫu vào Form", use_container_width=True):
+        if col_btn_load.button("Nạp dữ liệu mẫu vào Form", use_container_width=True, key="btn_load_sample"):
             if selected_sample != "-- Chọn ca bệnh mẫu để thử nghiệm --":
                 sample_data = sample_cases[selected_sample]["data"]
                 for col, val in sample_data.items():
@@ -362,7 +362,7 @@ def main() -> None:
                 st.rerun()
                 
         # Nút đặt lại giá trị mặc định
-        if col_btn_reset.button("Đặt lại giá trị mặc định", use_container_width=True):
+        if col_btn_reset.button("Đặt lại giá trị mặc định", use_container_width=True, key="btn_reset_default"):
             for col, def_val in default_values.items():
                 st.session_state[f"field_{col}"] = def_val
             st.info("Đã đặt lại toàn bộ biểu mẫu về giá trị mặc định chuẩn.")
@@ -429,7 +429,7 @@ def main() -> None:
                 collected_data['Neurological Assessments'] = st.radio("Đánh giá khiếm khuyết thần kinh (Neurological Score):", options=[1, 2, 3], horizontal=True, key="field_Neurological Assessments")
                 
         st.markdown("<br>", unsafe_allow_html=True)
-        btn_predict = st.button("TIẾN HÀNH DỰ ĐOÁN", use_container_width=True)
+        btn_predict = st.button("TIẾN HÀNH DỰ ĐOÁN", use_container_width=True, key="btn_predict_single")
         
         if btn_predict:
             st.markdown("---")
@@ -498,7 +498,8 @@ def main() -> None:
                     data=csv_bytes,
                     file_name="template_benh_nhan.csv",
                     mime="text/csv",
-                    use_container_width=True
+                    use_container_width=True,
+                    key="btn_download_template"
                 )
                 
         if uploaded_file is not None:
@@ -509,7 +510,7 @@ def main() -> None:
                 with st.expander("Xem trước 5 dòng dữ liệu đầu tiên", expanded=False):
                     st.dataframe(batch_df.head())
                     
-                if st.button("TIẾN HÀNH DỰ ĐOÁN", use_container_width=True):
+                if st.button("TIẾN HÀNH DỰ ĐOÁN", use_container_width=True, key="btn_predict_batch"):
                     with st.spinner("Hệ thống đang tiền xử lý, bù khuyết và chạy phân loại qua mô hình XGBoost..."):
                         results: List[Dict[str, Any]] = []
                         
@@ -565,7 +566,8 @@ def main() -> None:
                             data=out_csv,
                             file_name=f"ket_qua_chan_doan_{uploaded_file.name}.csv",
                             mime="text/csv",
-                            use_container_width=True
+                            use_container_width=True,
+                            key="btn_download_batch_result"
                         )
             except Exception as e:
                 st.error(f"Lỗi xử lý tệp: {e}")
