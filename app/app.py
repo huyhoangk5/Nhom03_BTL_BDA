@@ -149,16 +149,30 @@ def apply_mechanism_1_impute(
     missing_cols: List[str] = []
     
     for col in num_columns:
-        if col not in df_clean.columns or pd.isna(df_clean[col].iloc[0]):
-            df_clean[col] = medians[col]
-            imputed_count += 1
+        if col not in df_clean.columns:
+            df_clean[col] = float(medians[col])
+            imputed_count += len(df_clean)
             missing_cols.append(col)
+        else:
+            df_clean[col] = pd.to_numeric(df_clean[col], errors="coerce")
+            missing_mask = df_clean[col].isna()
+            if missing_mask.any():
+                df_clean.loc[missing_mask, col] = float(medians[col])
+                imputed_count += int(missing_mask.sum())
+                missing_cols.append(col)
             
     for col in cat_columns:
-        if col not in df_clean.columns or pd.isna(df_clean[col].iloc[0]):
+        if col not in df_clean.columns:
             df_clean[col] = modes[col]
-            imputed_count += 1
+            imputed_count += len(df_clean)
             missing_cols.append(col)
+        else:
+            missing_mask = df_clean[col].isna() | (df_clean[col].astype(str).str.strip() == "")
+            if missing_mask.any():
+                df_clean[col] = df_clean[col].astype(object)
+                df_clean.loc[missing_mask, col] = modes[col]
+                imputed_count += int(missing_mask.sum())
+                missing_cols.append(col)
             
     return df_clean, imputed_count, missing_cols
 
